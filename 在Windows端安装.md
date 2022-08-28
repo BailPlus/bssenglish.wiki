@@ -18,6 +18,7 @@
 ### 1.2.安装Python
 1. 双击下载好的安装包打开。
 2. 勾选左下角包含`path`字样的复选框，以将Python添加到PATH环境变量。
+3. 点击
 ## 2.解压源码包
 从本软件的发行页面（[https://github.com/BailPlus/bssenglish/releases](https://github.com/BailPlus/bssenglish/releases)）下载最新版本的`Source Code (zip)`，并使用压缩软件解压到任意文件夹，作为安装目录。
 
