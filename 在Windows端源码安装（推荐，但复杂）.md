@@ -18,8 +18,12 @@
 提示：如果下载速度慢，可使用迅雷进行提速。
 ### 1.2.安装Python
 1. 双击下载好的安装包打开。
-2. 勾选左下角包含`path`字样的复选框，以将Python添加到PATH环境变量。
-3. 点击
+2. 勾选左下角“Add python.exe to PATH”复选框，以将Python添加到PATH环境变量。
+3. 点击“Install Now”即可一键安装。
+4. 如果想改路径的话请跳过上一步，在勾选复选框后点击“Customize installation”。
+5. 在“Optional Features”页面必须勾选的项目：pip,tcl/tk and IDLE,py launcher，其他的科室自己情况勾选。点击“Next”。
+6. 在“Advanced Options”页面不要改动任何复选框，在下方输入框可以更改路径。点击“Install”。
+7. 静待安装完成
 ## 2.解压源码包
 1. 从本软件的发行页面（ https://github.com/BailPlus/bssenglish/releases ）下载最新版本的`Source Code (zip)`，并使用压缩软件解压到任意文件夹。
 注意：一定要将压缩包内的文件全部解压，不然会导致程序不能运行。
